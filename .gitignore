@@ -1,0 +1,13 @@
+# Sensitive config (contains bot token and chat ID)
+config.json
+
+# Logs
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# OS
+.DS_Store
